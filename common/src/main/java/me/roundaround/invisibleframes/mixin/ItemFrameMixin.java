@@ -30,7 +30,7 @@ public abstract class ItemFrameMixin extends HangingEntity {
   @Inject(
       method = "interact", at = @At(
       value = "INVOKE",
-      target = "Lnet/minecraft/world/entity/decoration/ItemFrame;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"
+      target = "Lnet/minecraft/world/entity/decoration/ItemFrame;playSound(Lnet/minecraft/sounds/SoundEvent;)V"
   ), cancellable = true
   )
   private void interact(
